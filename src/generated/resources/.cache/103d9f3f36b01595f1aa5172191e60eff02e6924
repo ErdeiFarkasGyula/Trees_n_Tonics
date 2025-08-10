@@ -1,0 +1,4 @@
+// 1.20.1	2025-08-10T12:09:20.7789025	Registries
+a9f8ff24a7197da411cf85809675ffd4303e4e9f data/trees_n_tonics/forge/biome_modifier/add_tree.json
+c5645f4120fab8ced3ac7080addef62b2d7e9156 data/trees_n_tonics/worldgen/configured_feature/rare_tree.json
+30194bcdcd02d098c81e0a2bb475fb1b08694001 data/trees_n_tonics/worldgen/placed_feature/rare_tree.json

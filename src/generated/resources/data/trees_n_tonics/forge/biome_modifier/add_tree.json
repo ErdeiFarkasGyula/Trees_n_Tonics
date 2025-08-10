@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#forge:is_plains",
+  "features": "trees_n_tonics:rare_tree",
+  "step": "vegetal_decoration"
+}

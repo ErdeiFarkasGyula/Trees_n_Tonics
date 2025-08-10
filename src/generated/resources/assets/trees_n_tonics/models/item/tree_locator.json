@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "trees_n_tonics:item/tree_locator"
+  }
+}
